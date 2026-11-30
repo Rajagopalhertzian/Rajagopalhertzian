@@ -239,9 +239,9 @@ _<sub>Scanned 38 public, non-fork repositories. Counts represent repositories co
 
 | PROJECT | DETECTED TOPICS / KEYWORDS | LAST PUSH |
 |:---|:---|:---:|
+| [splade_rag_project](https://github.com/Rajagopalhertzian/splade_rag_project) | rag · retrieval · transformers | 2026-11-30 |
 | [haystack-cassandra](https://github.com/Rajagopalhertzian/haystack-cassandra) | llm · rag | 2026-11-27 |
 | [RAG_Forge](https://github.com/Rajagopalhertzian/RAG_Forge) | agentic · agent · langchain · langgraph | 2026-11-25 |
-| [splade_rag_project](https://github.com/Rajagopalhertzian/splade_rag_project) | rag · retrieval · transformers | 2026-11-22 |
 | [enterprise-hybrid-rag](https://github.com/Rajagopalhertzian/enterprise-hybrid-rag) | rag · transformers | 2026-11-20 |
 | [ledgerlens](https://github.com/Rajagopalhertzian/ledgerlens) | agentic · agent · langchain · langgraph | 2026-11-19 |
 | [Myportfolio](https://github.com/Rajagopalhertzian/Myportfolio) | agentic · agent · genai · ai-agent | 2026-11-07 |
