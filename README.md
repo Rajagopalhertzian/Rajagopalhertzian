@@ -239,8 +239,8 @@ _<sub>Scanned 47 public, non-fork repositories. Counts represent repositories co
 
 | PROJECT | DETECTED TOPICS / KEYWORDS | LAST PUSH |
 |:---|:---|:---:|
+| [HybridGraphRAG](https://github.com/Rajagopalhertzian/HybridGraphRAG) | rag | 2026-12-09 |
 | [Multi-Data-RAG-vanna.ai](https://github.com/Rajagopalhertzian/Multi-Data-RAG-vanna.ai) | rag · openai · transformers | 2026-12-06 |
-| [HybridGraphRAG](https://github.com/Rajagopalhertzian/HybridGraphRAG) | rag | 2026-12-06 |
 | [RAG-Embedding-Retrieval-Benchmark](https://github.com/Rajagopalhertzian/RAG-Embedding-Retrieval-Benchmark) | rag · retrieval | 2026-12-06 |
 | [Multi_Modal_RAG_MinerU](https://github.com/Rajagopalhertzian/Multi_Modal_RAG_MinerU) | rag | 2026-12-05 |
 | [CRAG_Langchian](https://github.com/Rajagopalhertzian/CRAG_Langchian) | langchain · rag · transformers | 2026-12-04 |
