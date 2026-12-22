@@ -221,7 +221,7 @@ My focus is on **systems that go beyond generating responses** — systems capab
 
 ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white) **14 repos** &nbsp; ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) **12 repos** &nbsp; ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) **11 repos** &nbsp; ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white) **10 repos** &nbsp; ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) **9 repos** &nbsp; ![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge&logo=workflow&logoColor=white) **7 repos** &nbsp; ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=database&logoColor=white) **7 repos** &nbsp; ![MCP](https://img.shields.io/badge/MCP-8B5CF6?style=for-the-badge&logo=plug&logoColor=white) **6 repos** &nbsp; ![ChromaDB](https://img.shields.io/badge/ChromaDB-E85D75?style=for-the-badge&logo=database&logoColor=white) **6 repos** &nbsp; ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white) **5 repos** &nbsp; ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=database&logoColor=white) **3 repos** &nbsp; ![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=cpu&logoColor=white) **2 repos** &nbsp; ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) **2 repos** &nbsp; ![CrewAI](https://img.shields.io/badge/CrewAI-7C3AED?style=for-the-badge&logo=robot&logoColor=white) **1 repos** &nbsp; ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8B5CF6?style=for-the-badge&logo=book&logoColor=white) **1 repos** &nbsp; ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) **1 repos** &nbsp; ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) **1 repos** &nbsp; ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) **1 repos** &nbsp; ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) **1 repos**
 
-_<sub>Scanned 50 public, non-fork repositories. Counts represent repositories containing each technology.</sub>_
+_<sub>Scanned 51 public, non-fork repositories. Counts represent repositories containing each technology.</sub>_
 
 <!-- TECH-STACK:END -->
 
@@ -239,6 +239,7 @@ _<sub>Scanned 50 public, non-fork repositories. Counts represent repositories co
 
 | PROJECT | DETECTED TOPICS / KEYWORDS | LAST PUSH |
 |:---|:---|:---:|
+| [Atlas_RAG](https://github.com/Rajagopalhertzian/Atlas_RAG) | rag | 2026-12-22 |
 | [AgenticHybridGraphRAG](https://github.com/Rajagopalhertzian/AgenticHybridGraphRAG) | agentic · agent · rag | 2026-12-21 |
 | [AgentVision](https://github.com/Rajagopalhertzian/AgentVision) | agent · agents · mcp · generative-ai | 2026-12-10 |
 | [HybridGraphRAG](https://github.com/Rajagopalhertzian/HybridGraphRAG) | rag | 2026-12-09 |
@@ -250,9 +251,8 @@ _<sub>Scanned 50 public, non-fork repositories. Counts represent repositories co
 | [airllm-rag](https://github.com/Rajagopalhertzian/airllm-rag) | langchain · crewai · llm · rag | 2026-12-03 |
 | [haystack-research-assistant](https://github.com/Rajagopalhertzian/haystack-research-assistant) | agent · langchain · langgraph · llm | 2026-12-02 |
 | [Hybrid-RAG-Using-LlamaIndex-LlamaParse](https://github.com/Rajagopalhertzian/Hybrid-RAG-Using-LlamaIndex-LlamaParse) | llm · rag · retrieval · llama | 2026-11-30 |
-| [splade_rag_project](https://github.com/Rajagopalhertzian/splade_rag_project) | rag · retrieval · transformers | 2026-11-30 |
 
-_<sub>28 matching public repositories detected; showing up to 12, sorted by latest push.</sub>_
+_<sub>29 matching public repositories detected; showing up to 12, sorted by latest push.</sub>_
 
 <!-- AI-PROJECTS:END -->
 
