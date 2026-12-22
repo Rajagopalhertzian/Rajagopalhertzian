@@ -239,7 +239,7 @@ _<sub>Scanned 50 public, non-fork repositories. Counts represent repositories co
 
 | PROJECT | DETECTED TOPICS / KEYWORDS | LAST PUSH |
 |:---|:---|:---:|
-| [AgenticHybridGraphRAG](https://github.com/Rajagopalhertzian/AgenticHybridGraphRAG) | agentic · agent · rag | 2026-12-20 |
+| [AgenticHybridGraphRAG](https://github.com/Rajagopalhertzian/AgenticHybridGraphRAG) | agentic · agent · rag | 2026-12-21 |
 | [AgentVision](https://github.com/Rajagopalhertzian/AgentVision) | agent · agents · mcp · generative-ai | 2026-12-10 |
 | [HybridGraphRAG](https://github.com/Rajagopalhertzian/HybridGraphRAG) | rag | 2026-12-09 |
 | [Multi-Data-RAG-vanna.ai](https://github.com/Rajagopalhertzian/Multi-Data-RAG-vanna.ai) | rag · openai · transformers | 2026-12-06 |
